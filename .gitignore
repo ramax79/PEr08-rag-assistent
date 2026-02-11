@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv_py311/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Файлы конфигурации с секретами
+.env
+
+# Данные ChromaDB
+chroma_db/
+
+# Кеш
+cache.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
